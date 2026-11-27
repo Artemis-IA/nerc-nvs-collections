@@ -14,7 +14,7 @@
     dcterms:conformsTo <https://w3id.org/env/puv>,
         <https://w3id.org/iadopt/ont> ;
     dcterms:creator "British Oceanographic Data Centre" ;
-    dcterms:date "2026-11-21 02:00:01.0" ;
+    dcterms:date "2026-11-27 02:00:00.0" ;
     dcterms:description "Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC's systems but external users can use any appropriate units." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher "Natural Environment Research Council" ;
@@ -23,7 +23,7 @@
     grg:RE_RegisterOwner "British Oceanographic Data Centre" ;
     rdfs:comment "Governance for vocabularies used within the data centre" ;
     rdfs:seeAlso <https://github.com/nvs-vocabs/P01> ;
-    owl:versionInfo "1391" ;
+    owl:versionInfo "1392" ;
     skos:altLabel "BODC PUV" ;
     skos:member <http://vocab.nerc.ac.uk/collection/P01/current/1IPSWF45/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/2IPSWF45/>,
@@ -4479,6 +4479,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/B1299181/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/B1774210/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/B1970031/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO4/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO9/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/B2024797/>,
@@ -4958,6 +4959,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/BDOLINI3/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/BDOSULF7/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/BDOSULF8/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/BDROXYB1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/BDROXYB7/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/BDROXYH9/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/BDTCNK01/>,
@@ -152765,6 +152767,30 @@
         <http://vocab.nerc.ac.uk/collection/S02/current/S029/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S017/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO1/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::B1SULFO1" ;
+    dcterms:date "2026-11-26 11:32:55.0" ;
+    dcterms:identifier "SDN:P01::B1SULFO1" ;
+    pav:authoredOn "2026-11-26 11:32:55.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO1/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "Conc_CAS41997-13-1_drysed<2000um_ws_lchrms" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/SCOC/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00080/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004638/> ;
+    skos:definition "The quantity or mass of the specified analyte contained in a subsample of wet sediment that passes through a 2000 micron sieve and analysed by the specified method. The measurement is then reported on a dry weight basis."@en ;
+    skos:notation "SDN:P01::B1SULFO1" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Concentration of 1,1,2,2,3,3,4,4,5,5,6,6,6-tridecafluorohexane-1-sulfonamide {perfluorohexanesulfonamide CAS 41997-13-1} per unit dry weight of sediment <2000um by wet sieving and liquid chromatography-high resolution mass spectrometry"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUKG/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S041/>,
+        <http://vocab.nerc.ac.uk/collection/S03/current/S03220/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S041212/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/B1SULFO4/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::B1SULFO4" ;
     dcterms:date "2026-06-23 16:48:18.0" ;
@@ -164237,6 +164263,29 @@
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUKG/>,
         <http://vocab.nerc.ac.uk/collection/S02/current/S055/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S037/> .
+
+<http://vocab.nerc.ac.uk/collection/P01/current/BDROXYB1/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::BDROXYB1" ;
+    dcterms:date "2026-11-26 11:32:55.0" ;
+    dcterms:identifier "SDN:P01::BDROXYB1" ;
+    pav:authoredOn "2026-11-26 11:32:55.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/BDROXYB1/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "Conc_CAS131-56-6_drysed_lcms" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/SCOC/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00136/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004585/> ;
+    skos:definition "The quantity or mass of the specified analyte contained in a dried, unsieved subsample of sediment and analysed by the specified method."@en ;
+    skos:notation "SDN:P01::BDROXYB1" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Concentration of 2,4-dihydroxybenzophenone {CAS 131-56-6} per unit dry weight of sediment by liquid chromatography-mass spectrometry"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUKG/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S041/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04246/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/BDROXYB7/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::BDROXYB7" ;
