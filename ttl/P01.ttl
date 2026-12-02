@@ -14,7 +14,7 @@
     dcterms:conformsTo <https://w3id.org/env/puv>,
         <https://w3id.org/iadopt/ont> ;
     dcterms:creator "British Oceanographic Data Centre" ;
-    dcterms:date "2026-11-27 02:00:00.0" ;
+    dcterms:date "2026-12-02 02:00:01.0" ;
     dcterms:description "Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC's systems but external users can use any appropriate units." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher "Natural Environment Research Council" ;
@@ -23,7 +23,7 @@
     grg:RE_RegisterOwner "British Oceanographic Data Centre" ;
     rdfs:comment "Governance for vocabularies used within the data centre" ;
     rdfs:seeAlso <https://github.com/nvs-vocabs/P01> ;
-    owl:versionInfo "1392" ;
+    owl:versionInfo "1393" ;
     skos:altLabel "BODC PUV" ;
     skos:member <http://vocab.nerc.ac.uk/collection/P01/current/1IPSWF45/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/2IPSWF45/>,
@@ -14660,6 +14660,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/DATIONO5/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DATIONO8/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DATUSMU5/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/DAYSSP01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DAYXXXXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DB000889/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DB24FXX1/>,
@@ -114298,7 +114299,8 @@
     owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/PENW/> ;
     owl:versionInfo "5" ;
     skos:altLabel "DissPCB118" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00220/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
@@ -124173,7 +124175,8 @@
     owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/TETW/> ;
     owl:versionInfo "4" ;
     skos:altLabel "DissPCB77_FiltGF/F" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001565/> ;
@@ -169538,7 +169541,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH2BrI" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -169565,7 +169569,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "SD_CH2BrI_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -169593,7 +169598,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_CH2IBr_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -179584,7 +179590,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH3Br" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003278/> ;
@@ -206679,7 +206686,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CAS85535_water" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003732/> ;
@@ -224508,7 +224516,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_dichlorobiphenyl" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003934/> ;
@@ -231692,7 +231701,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_trichlorobiphenyl" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003733/> ;
@@ -264713,7 +264723,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS79-08-3_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003744/> ;
@@ -279518,7 +279529,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS631-64-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003738/> ;
@@ -310634,7 +310646,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "DissCFC13" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003146/> ;
@@ -317230,7 +317243,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH3I_gas_chromatography" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -320208,7 +320222,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH3I_SD_gas_chromatography" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -320326,7 +320341,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_334455_hexachlorobiphenyl" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003727/> ;
@@ -320349,7 +320365,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_223356_hexachlorobiphenyl" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003955/> ;
@@ -321022,7 +321039,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2ClI_gas_chromatography" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -321070,7 +321088,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2ClI_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -321096,7 +321115,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "SD_CH2ClI_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -321123,7 +321143,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH2ICl" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -321148,7 +321169,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2ClI" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -321956,7 +321978,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH2ClI_SD_gas_chromatography" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -333317,7 +333340,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS83-42-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003254/> ;
@@ -333340,7 +333364,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS13290-74-9_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003255/> ;
@@ -333363,7 +333388,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS89-60-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003210/> ;
@@ -333386,7 +333412,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS121-86-8_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003256/> ;
@@ -333409,7 +333436,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS89-59-8_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003209/> ;
@@ -404120,6 +404148,26 @@
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUKG/>,
         <http://vocab.nerc.ac.uk/collection/S02/current/S055/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/DAYSSP01/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::DAYSSP01" ;
+    dcterms:date "2026-12-01 14:41:18.0" ;
+    dcterms:identifier "SDN:P01::DAYSSP01" ;
+    pav:authoredOn "2026-12-01 14:41:18.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/DAYSSP01/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "sampling_day_phase" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/SAMP/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600363/>,
+        <http://vocab.nerc.ac.uk/collection/S29/current/PE001601/> ;
+    skos:definition "The part of the day-night cycle expressed as a noun during which a sample is collected. Values may include, for example, \"day\", \"night\", \"dusk\", \"dawn\"."@en ;
+    skos:notation "SDN:P01::DAYSSP01" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Day phase of sampling event"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/XXXX/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/DAYXXXXX/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::DAYXXXXX" ;
     dcterms:date "2009-04-26 14:52:20.0" ;
@@ -404564,7 +404612,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "Conc_CH2Br2_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -404592,7 +404641,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "CH2Br2_<GF/C" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00612/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -404620,7 +404670,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "CH2Br2_unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -404645,7 +404696,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2Br2_water_unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -405504,7 +405556,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS107-06-2_Filt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003247/> ;
@@ -405839,7 +405892,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_SD_CH3I_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -405893,7 +405947,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_SD_CH2Br2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -405947,7 +406002,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_SD_CH2ICI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -406001,7 +406057,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_SD_CHBrI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -406056,7 +406113,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_SD_CH2I2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -406276,7 +406334,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_uncert_CH3I_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -406328,7 +406387,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_uncert_CH2Br2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -406380,7 +406440,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_uncert_CH2ICI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -406432,7 +406493,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_uncert_CHBrI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -406485,7 +406547,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_uncert_CH2I2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -406698,7 +406761,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH3I_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -406748,7 +406812,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH2Br2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003034/> ;
@@ -406821,7 +406886,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH2ICI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -406895,7 +406961,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CHBrI_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002957/> ;
@@ -406994,7 +407061,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH2I2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -407226,7 +407294,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CAS107-06-2_water<0.4/0.45um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003247/> ;
@@ -411077,7 +411146,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2I2_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -411103,7 +411173,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "SD_CH2I2_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -411158,7 +411229,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH2I2_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -411183,7 +411255,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CH2I2" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -439004,7 +439077,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Fr-113" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002935/> ;
@@ -464495,7 +464569,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Fr-11" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002961/> ;
@@ -464520,7 +464595,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Fr-12" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002929/> ;
@@ -510396,7 +510472,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB153_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001530/> ;
@@ -510419,7 +510496,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB180_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001733/> ;
@@ -510442,7 +510520,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB52_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001047/> ;
@@ -510864,7 +510943,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB101_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001803/> ;
@@ -510887,7 +510967,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB28_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001859/> ;
@@ -511301,7 +511382,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB138_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001719/> ;
@@ -511324,7 +511406,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB28_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001859/> ;
@@ -511715,7 +511798,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB118_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001061/> ;
@@ -512130,7 +512214,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB101_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001803/> ;
@@ -512153,7 +512238,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB153_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001530/> ;
@@ -512176,7 +512262,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB52_CW_WT_W_GF" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00619/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001047/> ;
@@ -513012,7 +513099,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB138_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001719/> ;
@@ -513566,7 +513654,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB105_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001089/> ;
@@ -513589,7 +513678,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "CB180_CW_WT_W" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00626/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001733/> ;
@@ -652496,7 +652586,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "C2H5I" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002995/> ;
@@ -652522,7 +652613,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "SD_C2H5I_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002995/> ;
@@ -652550,7 +652642,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_C2H5I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002995/> ;
@@ -652624,7 +652717,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "SD_CH3I_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -652651,7 +652745,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Conc_CH3I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -701118,7 +701213,8 @@
     owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/CE1W/> ;
     owl:versionInfo "5" ;
     skos:altLabel "Fr-11/kg_error" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002961/> ;
@@ -701146,7 +701242,8 @@
     owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/CE2W/> ;
     owl:versionInfo "4" ;
     skos:altLabel "Fr-12/kg" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002929/> ;
@@ -701174,7 +701271,8 @@
     owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/CE3W/> ;
     owl:versionInfo "4" ;
     skos:altLabel "Fr-113/kg" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002935/> ;
@@ -707155,7 +707253,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "DissCH3I_<GF/C" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00612/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -790056,7 +790155,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "pp_CFC113" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00640/> ;
     skos:definition "Unavailable"@en ;
     skos:notation "SDN:P01::P113GCTX" ;
@@ -837872,7 +837972,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "DissPCB77" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001565/> ;
@@ -859543,7 +859644,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "pp_CFC11" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00640/> ;
     skos:definition "Unavailable"@en ;
     skos:notation "SDN:P01::PF11GCTX" ;
@@ -859565,7 +859667,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "pp_CFC12" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00640/> ;
     skos:definition "Unavailable"@en ;
     skos:notation "SDN:P01::PF12GCTX" ;
@@ -892107,7 +892210,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH3I_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -892133,7 +892237,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH3I_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -892203,7 +892308,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH2ClI_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -892229,7 +892335,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH2ClI_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -893216,7 +893323,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH2I2_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -893242,7 +893350,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Prodn_CH2I2_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -913978,7 +914087,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH2ClI_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -914007,7 +914117,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH2ClI_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002930/> ;
@@ -914036,7 +914147,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH2I2_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -914065,7 +914177,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH2I2_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002928/> ;
@@ -914094,7 +914207,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH3I_200um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00605/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -914123,7 +914237,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "4" ;
     skos:altLabel "SE_Prodn_CH3I_0.2um" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DOHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/HLDE/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600017/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00556/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -947978,7 +948093,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS79-34-5_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003232/> ;
@@ -948028,7 +948144,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS75-34-3_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS000942/> ;
@@ -948053,7 +948170,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS75-35-4_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003250/> ;
@@ -948078,7 +948196,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS95-50-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003235/> ;
@@ -948103,7 +948222,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS107-06-2_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003247/> ;
@@ -948128,7 +948248,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS78-87-5_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001516/> ;
@@ -948181,7 +948302,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS541-73-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003249/> ;
@@ -948206,7 +948328,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS106-46-7_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003234/> ;
@@ -950973,7 +951096,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS156-59-2_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS000333/> ;
@@ -950998,7 +951122,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Diss_CAS156-60-5_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003149/> ;
@@ -959691,7 +959816,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS11097-69-1_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002279/> ;
@@ -959714,7 +959840,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS11096-82-5_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002286/> ;
@@ -959737,7 +959864,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB8_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001096/> ;
@@ -959760,7 +959888,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB18_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001817/> ;
@@ -959783,7 +959912,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB22_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001873/> ;
@@ -959806,7 +959936,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB28_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00221/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -959830,7 +959961,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB31_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001880/> ;
@@ -959853,7 +959985,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB44_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001775/> ;
@@ -959876,7 +960009,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB47_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001033/> ;
@@ -959899,7 +960033,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB49_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001796/> ;
@@ -959922,7 +960057,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB52_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00194/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -959946,7 +960082,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB54_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001824/> ;
@@ -959969,7 +960106,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB56_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001852/> ;
@@ -959992,7 +960130,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB66_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001838/> ;
@@ -960015,7 +960154,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB70_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001831/> ;
@@ -960038,7 +960178,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB74_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001887/> ;
@@ -960061,7 +960202,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB85_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001747/> ;
@@ -960084,7 +960226,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB87_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001754/> ;
@@ -960107,7 +960250,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB95_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001768/> ;
@@ -960131,7 +960275,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Diss_PCB97_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001691/> ;
@@ -960154,7 +960299,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB99_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001789/> ;
@@ -960177,7 +960323,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB101_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00148/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -960201,7 +960348,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB104_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001810/> ;
@@ -960224,7 +960372,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB105_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001089/> ;
@@ -960247,7 +960396,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB110_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001845/> ;
@@ -960270,7 +960420,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB114_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001544/> ;
@@ -960293,7 +960444,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB118_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00220/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -960317,7 +960469,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB123_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001537/> ;
@@ -960340,7 +960493,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB128_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001649/> ;
@@ -960363,7 +960517,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB132_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001670/> ;
@@ -960386,7 +960541,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB137_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001740/> ;
@@ -960409,7 +960565,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB138_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00146/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -960433,7 +960590,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB141_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001761/> ;
@@ -960456,7 +960614,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB149_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001684/> ;
@@ -960479,7 +960638,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB151_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001782/> ;
@@ -960502,7 +960662,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB153_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00163/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -960526,7 +960687,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB155_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001019/> ;
@@ -960549,7 +960711,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB156_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001082/> ;
@@ -960572,7 +960735,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB157_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001068/> ;
@@ -960595,7 +960759,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB158_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001866/> ;
@@ -960618,7 +960783,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB167_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001054/> ;
@@ -960641,7 +960807,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB170_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001642/> ;
@@ -960664,7 +960831,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB174_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001663/> ;
@@ -960687,7 +960855,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB177_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001901/> ;
@@ -960710,7 +960879,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB180_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/P35/current/EPC00147/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -960734,7 +960904,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB183_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001712/> ;
@@ -960757,7 +960928,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB187_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001698/> ;
@@ -960780,7 +960952,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB188_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001705/> ;
@@ -960803,7 +960976,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB189_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001075/> ;
@@ -960826,7 +961000,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB194_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001635/> ;
@@ -960849,7 +961024,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB199_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001628/> ;
@@ -960872,7 +961048,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB201_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001656/> ;
@@ -960895,7 +961072,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB202_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001677/> ;
@@ -960918,7 +961096,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB203_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001726/> ;
@@ -960941,7 +961120,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_PCB206_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/PPWC/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS001894/> ;
@@ -1040599,7 +1040779,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_C2H3Cl3" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00612/> ;
     skos:definition "Trap/purge gas chromatography (GF/C filtered)"@en ;
     skos:notation "SDN:P01::TCEAGCD3" ;
@@ -1040620,7 +1040801,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "C2H3Cl3" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/> ;
     skos:definition "Trap/purge gas chromatography mass spectrometry (unfiltered)"@en ;
     skos:notation "SDN:P01::TCEAGCTX" ;
@@ -1042571,7 +1042753,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "1" ;
     skos:altLabel "Diss_CAS630-20-6_Unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003251/> ;
@@ -1257849,7 +1258032,8 @@
     owl:deprecated "true" ;
     owl:versionInfo "4" ;
     skos:altLabel "Conc_1-C3H7I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/> ;
     skos:definition "Codes assigned in error with numeric leading digit which upsets netCDF.  Do not use: alternatives with identical labels and legal codes have been set up"@en ;
     skos:notation "SDN:P01::1IPSWF45" ;
@@ -1257873,7 +1258057,8 @@
     owl:deprecated "true" ;
     owl:versionInfo "4" ;
     skos:altLabel "Conc_2-C3H7I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/> ;
     skos:definition "Codes assigned in error with numeric leading digit which upsets netCDF.  Do not use: alternatives with identical labels and legal codes have been set up"@en ;
     skos:notation "SDN:P01::2IPSWF45" ;
@@ -1277592,6 +1277777,7 @@
     owl:versionInfo "2" ;
     skos:altLabel "CFC-113/kg" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/P01/current/MDMAP003/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -1278474,6 +1278660,7 @@
     skos:altLabel "CFC-11/kg" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/A05/current/EV_TTRACE/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDMAP001/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -1278501,6 +1278688,7 @@
     skos:altLabel "CFC-12/kg" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/A05/current/EV_TTRACE/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDMAP002/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -1285817,7 +1286005,8 @@
     owl:deprecated "true" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH3I_GC" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
@@ -1285845,7 +1286034,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_1-C3H7I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003219/> ;
@@ -1285873,7 +1286063,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "3" ;
     skos:altLabel "Conc_2-C3H7I_<0.45" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS003218/> ;
@@ -1289975,6 +1290166,7 @@
     owl:versionInfo "2" ;
     skos:altLabel "Fr-11/kg" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/A05/current/EV_TTRACE/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -1290003,6 +1290195,7 @@
     owl:versionInfo "2" ;
     skos:altLabel "Fr-12/kg" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/A05/current/EV_TTRACE/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
@@ -1290030,7 +1290223,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "Fr-113/kg" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/FR11/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002935/> ;
@@ -1290252,7 +1290446,8 @@
     owl:deprecated "false" ;
     owl:versionInfo "2" ;
     skos:altLabel "CH3I_unfilt" ;
-    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/COHW/>,
+        <http://vocab.nerc.ac.uk/collection/P02/current/DCMX/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002980/> ;
