@@ -90,23 +90,6 @@ PREFIX void:   <http://rdfs.org/ns/void#>
         skos:note              "accepted"@en;
         skos:prefLabel         "Bathymetry"@en .
 
-<http://vocab.nerc.ac.uk/collection/C48/current/MDG002/>
-        rdf:type               skos:Concept;
-        dce:identifier         "SDN:C48::MDG002";
-        dc:date                "2011-01-28 12:26:26.0";
-        dc:identifier          "SDN:C48::MDG002";
-        pav:authoredOn         "2011-01-28 12:26:26.0";
-        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG002/1/>;
-        pav:version            "1";
-        void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
-        owl:deprecated         "false";
-        owl:versionInfo        "1";
-        skos:altLabel          "";
-        skos:definition        "MEDIN data guideline for sediment sampling by grab or core for benthos"@en;
-        skos:notation          "SDN:C48::MDG002";
-        skos:note              "accepted"@en;
-        skos:prefLabel         "Sediment benthos grab core"@en .
-
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG022/>
         rdf:type               skos:Concept;
         dce:identifier         "SDN:C48::MDG022";
@@ -389,17 +372,17 @@ PREFIX void:   <http://rdfs.org/ns/void#>
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/>
         rdf:type               skos:Concept;
         dce:identifier         "SDN:C48::MDG012";
-        dc:date                "2018-10-08 20:48:01.0";
+        dc:date                "2026-12-03 09:02:23.0";
         dc:identifier          "SDN:C48::MDG012";
-        pav:authoredOn         "2018-10-08 20:48:01.0";
-        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/2/>;
-        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/1/>;
-        pav:version            "2";
+        pav:authoredOn         "2026-12-03 09:02:23.0";
+        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/3/>;
+        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/2/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/1/>;
+        pav:version            "3";
         void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
         owl:deprecated         "true";
-        owl:versionInfo        "2";
-        skos:altLabel          "";
-        skos:definition        "MEDIN data guideline for transfer video survey data"@en;
+        owl:versionInfo        "3";
+        skos:altLabel          "VIDEO";
+        skos:definition        "MEDIN data guideline for video surveys of species and benthos"@en;
         skos:notation          "SDN:C48::MDG012";
         skos:note              "deprecated"@en;
         skos:prefLabel         "Video survey"@en .
@@ -421,23 +404,6 @@ PREFIX void:   <http://rdfs.org/ns/void#>
         skos:notation          "SDN:C48::MDG017";
         skos:note              "deprecated"@en;
         skos:prefLabel         "Seabed survey control"@en .
-
-<http://vocab.nerc.ac.uk/collection/C48/current/MDG039/>
-        rdf:type               skos:Concept;
-        dce:identifier         "SDN:C48::MDG039";
-        dc:date                "2018-10-08 20:48:00.0";
-        dc:identifier          "SDN:C48::MDG039";
-        pav:authoredOn         "2018-10-08 20:48:00.0";
-        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG039/1/>;
-        pav:version            "1";
-        void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
-        owl:deprecated         "false";
-        owl:versionInfo        "1";
-        skos:altLabel          "AD_HOC";
-        skos:definition        "MEDIN data guideline for ad-hoc sightings and non-effort or quantitative based visual surveys of marine life"@en;
-        skos:notation          "SDN:C48::MDG039";
-        skos:note              "accepted"@en;
-        skos:prefLabel         "Ad-hoc sightings"@en .
 
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG032/>
         rdf:type               skos:Concept;
@@ -594,6 +560,24 @@ PREFIX void:   <http://rdfs.org/ns/void#>
         skos:note              "accepted"@en;
         skos:prefLabel         "Offshore geotechnical site investigation"@en .
 
+<http://vocab.nerc.ac.uk/collection/C48/current/MDG039/>
+        rdf:type               skos:Concept;
+        dce:identifier         "SDN:C48::MDG039";
+        dc:date                "2026-12-03 09:02:23.0";
+        dc:identifier          "SDN:C48::MDG039";
+        pav:authoredOn         "2026-12-03 09:02:23.0";
+        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG039/2/>;
+        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG039/1/>;
+        pav:version            "2";
+        void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
+        owl:deprecated         "false";
+        owl:versionInfo        "2";
+        skos:altLabel          "AD_HOC";
+        skos:definition        "MEDIN data guideline for ad-hoc sightings and non-effort-based surveys of marine life"@en;
+        skos:notation          "SDN:C48::MDG039";
+        skos:note              "accepted"@en;
+        skos:prefLabel         "Ad-hoc sightings"@en .
+
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG045/>
         rdf:type               skos:Concept;
         dce:identifier         "SDN:C48::MDG045";
@@ -614,17 +598,17 @@ PREFIX void:   <http://rdfs.org/ns/void#>
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/>
         rdf:type               skos:Concept;
         dce:identifier         "SDN:C48::MDG008";
-        dc:date                "2023-05-11 09:35:54.0";
+        dc:date                "2026-12-03 09:02:23.0";
         dc:identifier          "SDN:C48::MDG008";
-        pav:authoredOn         "2023-05-11 09:35:54.0";
-        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/3/>;
-        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/2/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/1/>;
-        pav:version            "3";
+        pav:authoredOn         "2026-12-03 09:02:23.0";
+        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/4/>;
+        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/2/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/3/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/1/>;
+        pav:version            "4";
         void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
         owl:deprecated         "false";
-        owl:versionInfo        "3";
-        skos:altLabel          "";
-        skos:definition        "MEDIN data guideline for species and benthos data by trawl or dredge"@en;
+        owl:versionInfo        "4";
+        skos:altLabel          "TRAWL_DREDGE";
+        skos:definition        "MEDIN data guideline for species and habitats data from trawl or dredge surveys"@en;
         skos:notation          "SDN:C48::MDG008";
         skos:note              "accepted"@en;
         skos:prefLabel         "Fish and benthos trawl tow"@en .
@@ -808,16 +792,17 @@ PREFIX void:   <http://rdfs.org/ns/void#>
 <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/>
         rdf:type               skos:Concept;
         dce:identifier         "SDN:C48::MDG048";
-        dc:date                "2022-02-11 12:22:04.0";
+        dc:date                "2026-12-03 09:02:23.0";
         dc:identifier          "SDN:C48::MDG048";
-        pav:authoredOn         "2022-02-11 12:22:04.0";
-        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/1/>;
-        pav:version            "1";
+        pav:authoredOn         "2026-12-03 09:02:23.0";
+        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/2/>;
+        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/1/>;
+        pav:version            "2";
         void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
         owl:deprecated         "false";
-        owl:versionInfo        "1";
+        owl:versionInfo        "2";
         skos:altLabel          "TIMED_SEARCH";
-        skos:definition        "MEDIN data guideline for timed search data"@en;
+        skos:definition        "MEDIN data guideline for timed searches for species and habitats"@en;
         skos:notation          "SDN:C48::MDG048";
         skos:note              "accepted"@en;
         skos:prefLabel         "Timed search survey"@en .
@@ -875,18 +860,36 @@ PREFIX void:   <http://rdfs.org/ns/void#>
         skos:note              "accepted"@en;
         skos:prefLabel         "Cetacean sighting"@en .
 
+<http://vocab.nerc.ac.uk/collection/C48/current/MDG002/>
+        rdf:type               skos:Concept;
+        dce:identifier         "SDN:C48::MDG002";
+        dc:date                "2026-12-03 09:02:23.0";
+        dc:identifier          "SDN:C48::MDG002";
+        pav:authoredOn         "2026-12-03 09:02:23.0";
+        pav:hasCurrentVersion  <http://vocab.nerc.ac.uk/collection/C48/current/MDG002/2/>;
+        pav:hasVersion         <http://vocab.nerc.ac.uk/collection/C48/current/MDG002/1/>;
+        pav:version            "2";
+        void:inDataset         <http://vocab.nerc.ac.uk/.well-known/void>;
+        owl:deprecated         "false";
+        owl:versionInfo        "2";
+        skos:altLabel          "GRAB_CORE";
+        skos:definition        "MEDIN data guideline for sediment sampling by grab or core for benthos"@en;
+        skos:notation          "SDN:C48::MDG002";
+        skos:note              "accepted"@en;
+        skos:prefLabel         "Sediment benthos grab core"@en .
+
 <http://vocab.nerc.ac.uk/collection/C48/current/>
         rdf:type                skos:Collection;
         rdfs:comment            "Governance for vocabularies used in MEDIN data and metadata documents";
         dc:alternative          "MEDIN Data Guides";
         dc:creator              "MEDIN Standards Group";
-        dc:date                 "2026-11-03 02:00:00.0";
+        dc:date                 "2026-12-04 02:00:00.0";
         dc:description          "Documents produced by the Marine Environmental Data and Information Network specifying information content standards for the collection of specific types of marine data";
         dc:publisher            "Natural Environment Research Council";
         dc:title                "MEDIN Data Guidelines";
         grg:RE_RegisterManager  "British Oceanographic Data Centre";
         grg:RE_RegisterOwner    "MEDIN Standards Group";
-        owl:versionInfo         "10";
+        owl:versionInfo         "11";
         skos:altLabel           "MEDIN Data Guides";
-        skos:member             <http://vocab.nerc.ac.uk/collection/C48/current/MDG029/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG033/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG023/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG040/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG002/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG022/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG024/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG030/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG014/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG034/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG042/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG013/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG036/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG015/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG003/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG037/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG004/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG027/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG047/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG049/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG001/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG017/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG039/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG032/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG019/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG007/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG011/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG043/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG044/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG031/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG009/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG041/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG045/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG018/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG020/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG025/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG005/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG028/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG035/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG038/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG046/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG016/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG010/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG006/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG021/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG026/>;
+        skos:member             <http://vocab.nerc.ac.uk/collection/C48/current/MDG029/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG033/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG023/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG040/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG022/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG024/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG030/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG014/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG034/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG042/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG013/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG036/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG015/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG003/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG037/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG004/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG027/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG047/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG049/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG001/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG012/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG017/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG032/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG019/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG007/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG011/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG043/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG044/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG031/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG009/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG041/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG039/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG045/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG008/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG018/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG020/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG025/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG005/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG028/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG035/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG038/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG046/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG016/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG010/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG048/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG026/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG002/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG006/> , <http://vocab.nerc.ac.uk/collection/C48/current/MDG021/>;
         skos:prefLabel          "MEDIN Data Guidelines" .
