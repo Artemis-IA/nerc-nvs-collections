@@ -14,7 +14,7 @@
     dcterms:conformsTo <https://w3id.org/env/puv>,
         <https://w3id.org/iadopt/ont> ;
     dcterms:creator "British Oceanographic Data Centre" ;
-    dcterms:date "2026-12-09 02:00:00.0" ;
+    dcterms:date "2026-12-11 02:00:01.0" ;
     dcterms:description "Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC's systems but external users can use any appropriate units." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher "Natural Environment Research Council" ;
@@ -23,7 +23,7 @@
     grg:RE_RegisterOwner "British Oceanographic Data Centre" ;
     rdfs:comment "Governance for vocabularies used within the data centre" ;
     rdfs:seeAlso <https://github.com/nvs-vocabs/P01> ;
-    owl:versionInfo "1395" ;
+    owl:versionInfo "1397" ;
     skos:altLabel "BODC PUV" ;
     skos:member <http://vocab.nerc.ac.uk/collection/P01/current/1IPSWF45/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/2IPSWF45/>,
@@ -24798,6 +24798,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/IDOATMUF/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/IDOAUCUF/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/IDREAN01/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/IDSINS01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/IDSMST01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/IDSPRE01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/IDTCRE01/>,
@@ -27345,6 +27346,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/MDTAHPP1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDULARI0/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDWD0010/>,
@@ -50284,6 +50286,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/ZECTENO6/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/ZECTENO7/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP1/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP5/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/ZELUINTC/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/ZELUSDP1/>,
@@ -100174,15 +100177,16 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/AGXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::AGXXICD2" ;
-    dcterms:date "2026-08-12 16:01:17.0" ;
+    dcterms:date "2026-12-09 10:08:17.0" ;
     dcterms:identifier "SDN:P01::AGXXICD2" ;
-    pav:authoredOn "2026-08-12 16:01:17.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/AGXXICD2/1/> ;
-    pav:version "1" ;
+    pav:authoredOn "2026-12-09 10:08:17.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/AGXXICD2/2/> ;
+    pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/AGXXICD2/1/> ;
+    pav:version "2" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "1" ;
-    skos:altLabel "DissAu<0.4/0.45_ICPMS" ;
+    owl:versionInfo "2" ;
+    skos:altLabel "DissAg<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
@@ -643000,6 +643004,26 @@
     skos:prefLabel "Identifier of receiving antenna"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUUU/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/IDSINS01/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::IDSINS01" ;
+    dcterms:date "2026-12-09 15:38:21.0" ;
+    dcterms:identifier "SDN:P01::IDSINS01" ;
+    pav:authoredOn "2026-12-09 15:38:21.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/IDSINS01/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "NetInstanceID" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/ACYC/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600156/>,
+        <http://vocab.nerc.ac.uk/collection/S29/current/PE001603/> ;
+    skos:definition "An arbitrary identifier given to a single sampling net to distinguish it from others and most commonly given to a single sampling net within multinet systems or a single section of net in a continuous plankton sampler."@en ;
+    skos:notation "SDN:P01::IDSINS01" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Identifier of sampling net instance"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/XXXX/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/IDSMST01/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::IDSMST01" ;
     dcterms:date "2024-06-19 08:17:36.0" ;
@@ -701743,79 +701767,114 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::MDVPHPP1" ;
-    dcterms:date "2015-04-09 09:04:10.0" ;
+    dcterms:date "2026-12-09 17:16:46.0" ;
     dcterms:identifier "SDN:P01::MDVPHPP1" ;
-    pav:authoredOn "2015-04-09 09:04:10.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/6/> ;
+    pav:authoredOn "2026-12-09 17:16:46.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/7/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/3/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/4/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/5/> ;
-    pav:version "6" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/5/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP1/6/> ;
+    pav:version "7" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "6" ;
+    owl:versionInfo "7" ;
     skos:altLabel "Mg-2,4-DVpheoporphyrin_a5_MME_water>GF/F_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CPWC/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/> ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004640/> ;
     skos:definition "The amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in acetone of the residue collected by GF/F filtration of a known volume of any water body. The quoted value either results from a single determination or the average of replicate determinations."@en ;
     skos:notation "SDN:P01::MDVPHPP1" ;
     skos:note "accepted"@en ;
-    skos:prefLabel "Concentration of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
+    skos:prefLabel "Concentration of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester {Mg_DVP} per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> ;
     iop:hasProperty <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/> .
 
-<http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/> rdf:type skos:Concept ;
-    dc:identifier "SDN:P01::MDVPHPP5" ;
-    dcterms:date "2015-04-09 09:04:10.0" ;
-    dcterms:identifier "SDN:P01::MDVPHPP5" ;
-    pav:authoredOn "2015-04-09 09:04:10.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/3/> ;
-    pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/1/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/2/> ;
-    pav:version "3" ;
+<http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP2/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::MDVPHPP2" ;
+    dcterms:date "2026-12-10 11:58:56.0" ;
+    dcterms:identifier "SDN:P01::MDVPHPP2" ;
+    pav:authoredOn "2026-12-10 11:58:56.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP2/1/> ;
+    pav:version "1" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "3" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "Mg-2,4-DVpheoporphyrin_a5_MME_water>GF/F_m_HPLC" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/CPWC/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004640/> ;
+    skos:definition "The amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in methanol of the residue collected by GF/F filtration of a known volume of any water body. The quoted value either results from a single determination or the average of replicate determinations."@en ;
+    skos:notation "SDN:P01::MDVPHPP2" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Concentration of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester {Mg_DVP} per unit volume of the water body [particulate >GF/F phase] by filtration, methanol extraction and high performance liquid chromatography (HPLC)"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S053/>,
+        <http://vocab.nerc.ac.uk/collection/S03/current/S03113/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> .
+
+<http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::MDVPHPP5" ;
+    dcterms:date "2026-12-09 17:22:11.0" ;
+    dcterms:identifier "SDN:P01::MDVPHPP5" ;
+    pav:authoredOn "2026-12-09 17:22:11.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/5/> ;
+    pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/1/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/2/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/3/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPHPP5/4/> ;
+    pav:version "5" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "5" ;
     skos:altLabel "Mg-2,4-DVpheoporphyrin_a5_MME_water>0.2um_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CPWC/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00430/> ;
-    skos:definition "HPLC assay of acetone extraction (GF/F filtered)"@en ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004640/> ;
+    skos:definition "The amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in acetone of the residue collected by 0.2um filtration of a known volume of any water body. The quoted value either results from a single determination or the average of replicate determinations."@en ;
     skos:notation "SDN:P01::MDVPHPP5" ;
     skos:note "accepted"@en ;
-    skos:prefLabel "Concentration of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester per unit volume of the water body [particulate >0.2um phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
+    skos:prefLabel "Concentration of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester {Mg_DVP} per unit volume of the water body [particulate >0.2um phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> ;
     iop:hasProperty <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::MDVPSDP1" ;
-    dcterms:date "2015-04-09 09:04:10.0" ;
+    dcterms:date "2026-12-09 17:16:46.0" ;
     dcterms:identifier "SDN:P01::MDVPSDP1" ;
-    pav:authoredOn "2015-04-09 09:04:10.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/3/> ;
+    pav:authoredOn "2026-12-09 17:16:46.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/4/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/1/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/2/> ;
-    pav:version "3" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/2/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MDVPSDP1/3/> ;
+    pav:version "4" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "3" ;
+    owl:versionInfo "4" ;
     skos:altLabel "Mg-2,4-DVpheoporphyrin_a5_MME_water>GF/F_SD_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CPWC/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/> ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004640/> ;
     skos:definition "The standard deviation of a set of measurements of the amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in acetone of the residue collected by GF/F filtration of a known volume of any water body."@en ;
     skos:notation "SDN:P01::MDVPSDP1" ;
     skos:note "accepted"@en ;
-    skos:prefLabel "Concentration standard deviation of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
+    skos:prefLabel "Concentration standard deviation of Mg-2,4-divinyl pheoporphyrin a5 monomethyl ester {Mg_DVP} per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/>,
+        <http://vocab.nerc.ac.uk/collection/S07/current/S0700007/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/MDWD0010/> rdf:type skos:Concept ;
@@ -1249329,14 +1249388,40 @@
     skos:altLabel "zeaxanthin+lutein_water>GF/F_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CARO/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/> ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004639/> ;
     skos:definition "The amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in acetone of the residue collected by GF/F filtration of a known volume of any water body. The quoted value either results from a single determination or the average of replicate determinations."@en ;
     skos:notation "SDN:P01::ZELUHPP1" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of zeaxanthin+lutein per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> .
+
+<http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP2/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::ZELUHPP2" ;
+    dcterms:date "2026-12-10 11:58:56.0" ;
+    dcterms:identifier "SDN:P01::ZELUHPP2" ;
+    pav:authoredOn "2026-12-10 11:58:56.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP2/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "zeaxanthin+lutein_water>GF/F_m_HPLC" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/CARO/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004639/> ;
+    skos:definition "The amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in methanol of the residue collected by GF/F filtration of a known volume of any water body. The quoted value either results from a single determination or the average of replicate determinations."@en ;
+    skos:notation "SDN:P01::ZELUHPP2" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Concentration of zeaxanthin+lutein per unit volume of the water body [particulate >GF/F phase] by filtration, methanol extraction and high performance liquid chromatography (HPLC)"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S053/>,
+        <http://vocab.nerc.ac.uk/collection/S03/current/S03113/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/ZELUHPP5/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::ZELUHPP5" ;
@@ -1249352,13 +1249437,15 @@
     skos:altLabel "zeaxanthin+lutein_water>0.2um_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CARO/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00430/> ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004639/> ;
     skos:definition "HPLC assay of acetone extraction (GF/F filtered)"@en ;
     skos:notation "SDN:P01::ZELUHPP5" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of zeaxanthin+lutein per unit volume of the water body [particulate >0.2um phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/ZELUINTC/> rdf:type skos:Concept ;
@@ -1249404,13 +1249491,16 @@
     skos:altLabel "zeaxanthin+lutein_water>GF/F_SD_HPLC" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/PIGX/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/CARO/>,
-        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00997/> ;
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS004639/> ;
     skos:definition "The standard deviation of a set of measurements of the amount (mass or moles) of the specified pigment determined by HPLC assay of a sample collected by dissolution in acetone of the residue collected by GF/F filtration of a known volume of any water body."@en ;
     skos:notation "SDN:P01::ZELUSDP1" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration standard deviation of zeaxanthin+lutein per unit volume of the water body [particulate >GF/F phase] by filtration, acetone extraction and high performance liquid chromatography (HPLC)"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UNGL/>,
-        <http://vocab.nerc.ac.uk/collection/S02/current/S053/> ;
+        <http://vocab.nerc.ac.uk/collection/S03/current/S0398/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04204/>,
+        <http://vocab.nerc.ac.uk/collection/S07/current/S0700007/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S027/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/ZENOTOX1/> rdf:type skos:Concept ;
@@ -1269810,18 +1269900,19 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::CDXXICD2" ;
-    dcterms:date "2015-07-08 11:09:34.0" ;
+    dcterms:date "2026-12-09 10:10:13.0" ;
     dcterms:identifier "SDN:P01::CDXXICD2" ;
-    pav:authoredOn "2015-07-08 11:09:34.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/4/> ;
+    pav:authoredOn "2026-12-09 10:10:13.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/5/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/2/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/3/> ;
-    pav:version "4" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/3/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/CDXXICD2/4/> ;
+    pav:version "5" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "4" ;
-    skos:altLabel "DissCd" ;
+    owl:versionInfo "5" ;
+    skos:altLabel "DissCd<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MTWD0009/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1274915,18 +1275006,19 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::CUXXICD2" ;
-    dcterms:date "2015-07-08 11:09:34.0" ;
+    dcterms:date "2026-12-09 10:11:09.0" ;
     dcterms:identifier "SDN:P01::CUXXICD2" ;
-    pav:authoredOn "2015-07-08 11:09:34.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/4/> ;
+    pav:authoredOn "2026-12-09 10:11:09.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/5/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/2/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/3/> ;
-    pav:version "4" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/3/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/CUXXICD2/4/> ;
+    pav:version "5" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "4" ;
-    skos:altLabel "DissCu" ;
+    owl:versionInfo "5" ;
+    skos:altLabel "DissCu<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MTWD0044/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1278779,21 +1278871,22 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::FEXXICD2" ;
-    dcterms:date "2016-03-22 10:27:10.0" ;
+    dcterms:date "2026-12-09 10:13:06.0" ;
     dcterms:identifier "SDN:P01::FEXXICD2" ;
-    pav:authoredOn "2016-03-22 10:27:10.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/7/> ;
+    pav:authoredOn "2026-12-09 10:13:06.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/8/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/3/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/4/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/5/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/6/> ;
-    pav:version "7" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/6/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/FEXXICD2/7/> ;
+    pav:version "8" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "7" ;
-    skos:altLabel "DissTotFe" ;
+    owl:versionInfo "8" ;
+    skos:altLabel "DissTotFe<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MTWD0021/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1278801,7 +1278894,7 @@
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS000284/> ;
-    skos:definition "Inductively-coupled plasma mass spectrometry (ICP-MS: 0.4/0.45um pore filtered)"@en ;
+    skos:definition "The amount (moles or mass) of the specified analyte, measured by Inductively-coupled plasma mass spectrometry (ICP-MS), in a sample of water passed through a 0.4 or 0.45 microns filter and normalised to a unit volume of sample."@en ;
     skos:notation "SDN:P01::FEXXICD2" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of total iron {total_Fe CAS 7439-89-6} per unit volume of the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration, acidification and inductively-coupled plasma mass spectrometry"@en ;
@@ -1291111,21 +1291204,22 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::MNXXICD2" ;
-    dcterms:date "2016-03-22 10:27:10.0" ;
+    dcterms:date "2026-12-09 10:16:05.0" ;
     dcterms:identifier "SDN:P01::MNXXICD2" ;
-    pav:authoredOn "2016-03-22 10:27:10.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/7/> ;
+    pav:authoredOn "2026-12-09 10:16:05.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/8/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/3/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/4/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/5/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/6/> ;
-    pav:version "7" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/6/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MNXXICD2/7/> ;
+    pav:version "8" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "7" ;
-    skos:altLabel "DissTotMn" ;
+    owl:versionInfo "8" ;
+    skos:altLabel "DissTotMn<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CTOCX004/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1291133,7 +1291227,7 @@
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS000305/> ;
-    skos:definition "Inductively-coupled plasma mass spectrometry (ICP-MS: 0.4/0.45um pore filtered)"@en ;
+    skos:definition "The amount (moles or mass) of the specified analyte, measured by Inductively-coupled plasma mass spectrometry (ICP-MS), in a sample of water passed through a 0.4 or 0.45 microns filter and normalised to a unit volume of sample."@en ;
     skos:notation "SDN:P01::MNXXICD2" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of total manganese {total_Mn CAS 7439-96-5} per unit volume of the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration, acidification and inductively-coupled plasma mass spectrometry"@en ;
@@ -1293472,18 +1293566,19 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::NIXXICD2" ;
-    dcterms:date "2015-07-08 11:09:34.0" ;
+    dcterms:date "2026-12-09 10:19:28.0" ;
     dcterms:identifier "SDN:P01::NIXXICD2" ;
-    pav:authoredOn "2015-07-08 11:09:34.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/4/> ;
+    pav:authoredOn "2026-12-09 10:19:28.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/5/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/2/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/3/> ;
-    pav:version "4" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/3/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/NIXXICD2/4/> ;
+    pav:version "5" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "4" ;
-    skos:altLabel "DissNi" ;
+    owl:versionInfo "5" ;
+    skos:altLabel "DissNi<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MTWD0051/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1293491,7 +1293586,7 @@
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002566/> ;
-    skos:definition "Inductively-coupled plasma mass spectrometry (ICP-MS: 0.4/0.45um pore filtered)"@en ;
+    skos:definition "The amount (moles or mass) of the specified analyte, measured by Inductively-coupled plasma mass spectrometry (ICP-MS), in a sample of water passed through a 0.4 or 0.45 microns filter and normalised to a unit volume of sample."@en ;
     skos:notation "SDN:P01::NIXXICD2" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of nickel {Ni CAS 7440-02-0} per unit volume of the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration, acidification and inductively-coupled plasma mass spectrometry"@en ;
@@ -1297112,18 +1297207,19 @@
 
 <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::PBXXICD2" ;
-    dcterms:date "2015-07-08 11:09:34.0" ;
+    dcterms:date "2026-12-09 10:20:19.0" ;
     dcterms:identifier "SDN:P01::PBXXICD2" ;
-    pav:authoredOn "2015-07-08 11:09:34.0" ;
-    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/4/> ;
+    pav:authoredOn "2026-12-09 10:20:19.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/5/> ;
     pav:hasVersion <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/2/>,
-        <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/3/> ;
-    pav:version "4" ;
+        <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/3/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/PBXXICD2/4/> ;
+    pav:version "5" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
-    owl:versionInfo "4" ;
-    skos:altLabel "DissPb" ;
+    owl:versionInfo "5" ;
+    skos:altLabel "DissPb<0.4/0.45_ICPMS" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/C67/current/TMXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MTWD0046/>,
         <http://vocab.nerc.ac.uk/collection/P02/current/MTWD/>,
@@ -1297131,7 +1297227,7 @@
         <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
         <http://vocab.nerc.ac.uk/collection/S26/current/MAT00563/>,
         <http://vocab.nerc.ac.uk/collection/S27/current/CS002545/> ;
-    skos:definition "Inductively-coupled plasma mass spectrometry (ICP-MS: 0.4/0.45um pore filtered)"@en ;
+    skos:definition "The amount (moles or mass) of the specified analyte, measured by Inductively-coupled plasma mass spectrometry (ICP-MS), in a sample of water passed through a 0.4 or 0.45 microns filter and normalised to a unit volume of sample."@en ;
     skos:notation "SDN:P01::PBXXICD2" ;
     skos:note "accepted"@en ;
     skos:prefLabel "Concentration of lead {Pb CAS 7439-92-1} per unit volume of the water body [dissolved plus reactive particulate <0.4/0.45um phase] by filtration, acidification and inductively-coupled plasma mass spectrometry"@en ;
