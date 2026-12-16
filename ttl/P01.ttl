@@ -14,7 +14,7 @@
     dcterms:conformsTo <https://w3id.org/env/puv>,
         <https://w3id.org/iadopt/ont> ;
     dcterms:creator "British Oceanographic Data Centre" ;
-    dcterms:date "2026-12-11 02:00:01.0" ;
+    dcterms:date "2026-12-16 02:00:00.0" ;
     dcterms:description "Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC's systems but external users can use any appropriate units." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher "Natural Environment Research Council" ;
@@ -23,7 +23,7 @@
     grg:RE_RegisterOwner "British Oceanographic Data Centre" ;
     rdfs:comment "Governance for vocabularies used within the data centre" ;
     rdfs:seeAlso <https://github.com/nvs-vocabs/P01> ;
-    owl:versionInfo "1397" ;
+    owl:versionInfo "1398" ;
     skos:altLabel "BODC PUV" ;
     skos:member <http://vocab.nerc.ac.uk/collection/P01/current/1IPSWF45/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/2IPSWF45/>,
@@ -15401,6 +15401,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/DSRNCV01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DSRNGR01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DSSPMT01/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/DSSPMT02/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DSSPPRMT/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DSSPXTMT/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/DSTOXIN2/>,
@@ -27686,6 +27687,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/MMANZZ01/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MMASAAD2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MMASISD2/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/MMBTHG14/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MMDBOX04/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MMETHYL7/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/MMGPP012/>,
@@ -37550,6 +37552,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/RISTOXI7/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/RMAHXX17/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/RMBIOL01/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/RMBTHG14/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/RMICROC1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/RMICROC2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/RMICROC3/>,
@@ -41991,6 +41994,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/TMOCXX21/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/TMOCXX22/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/TMPBXX23/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/TMPCLR14/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/TMPRDCS1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/TMPRDDM1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/TNCD6569/>,
@@ -62719,6 +62723,7 @@
     pav:version "3" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
+    owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/G254/> ;
     owl:versionInfo "3" ;
     skos:altLabel "WaterAbs_254nm_unfiltered" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPAB/>,
@@ -64565,6 +64570,7 @@
     pav:version "3" ;
     void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
     owl:deprecated "false" ;
+    owl:sameAs <http://vocab.nerc.ac.uk/collection/P09/current/G325/> ;
     owl:versionInfo "3" ;
     skos:altLabel "WaterAbs_325nm_unfiltered" ;
     skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/PPAB/>,
@@ -421429,6 +421435,26 @@
     skos:prefLabel "Description of sampling method"@en ;
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/XXXX/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/DSSPMT02/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::DSSPMT02" ;
+    dcterms:date "2026-12-15 17:08:05.0" ;
+    dcterms:identifier "SDN:P01::DSSPMT02" ;
+    pav:authoredOn "2026-12-15 17:08:05.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/DSSPMT02/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "net_trajectory_description" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/SAMP/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600147/>,
+        <http://vocab.nerc.ac.uk/collection/S29/current/PE001602/> ;
+    skos:definition "Text describing the movement of the net during a tow (e.g., 'oblique', 'vertical', 'targeted (aimed at krill swarm)')."@en ;
+    skos:notation "SDN:P01::DSSPMT02" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Description of sampling method (net trajectory)"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/XXXX/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/DSSPPRMT/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::DSSPPRMT" ;
     dcterms:date "2024-03-14 14:55:21.0" ;
@@ -710017,6 +710043,28 @@
         <http://vocab.nerc.ac.uk/collection/S04/current/S04119/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S023/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/MMBTHG14/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::MMBTHG14" ;
+    dcterms:date "2026-12-15 17:08:05.0" ;
+    dcterms:identifier "SDN:P01::MMBTHG14" ;
+    pav:authoredOn "2026-12-15 17:08:05.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/MMBTHG14/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "AvgHghtGEBCO14_10km" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/MBAN/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600335/>,
+        <http://vocab.nerc.ac.uk/collection/S29/current/PE001549/> ;
+    skos:definition "The average bathymetric height measurement over an area of 10km radius around the location of interest. Bathymetric height (depths are negative values) measurements have been derived from the 30 arc-second grid published by the GEBCO community in 2014."@en ;
+    skos:notation "SDN:P01::MMBTHG14" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Topographic height mean of seafloor relative to Mean Sea Level datum by derivation from GEBCO_14 30 arc-second global grid and computation over a 10 km radius"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/ULAA/>,
+        <http://vocab.nerc.ac.uk/collection/S05/current/S050303/>,
+        <http://vocab.nerc.ac.uk/collection/S07/current/S0700003/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/MMDBOX04/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::MMDBOX04" ;
     dcterms:date "2019-04-16 12:52:45.0" ;
@@ -943122,6 +943170,28 @@
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UCML/>,
         <http://vocab.nerc.ac.uk/collection/S02/current/S053/> .
 
+<http://vocab.nerc.ac.uk/collection/P01/current/RMBTHG14/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::RMBTHG14" ;
+    dcterms:date "2026-12-15 17:08:05.0" ;
+    dcterms:identifier "SDN:P01::RMBTHG14" ;
+    pav:authoredOn "2026-12-15 17:08:05.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/RMBTHG14/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "RngHghtGEBCO14_10km" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/MBAN/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600335/>,
+        <http://vocab.nerc.ac.uk/collection/S29/current/PE001549/> ;
+    skos:definition "The difference between the maximum and minimum bathymetric height measurement over an area of 10km radius around the location of interest. Bathymetric height (depths are negative values) measurements have been derived from the 30 arc-second grid published by the GEBCO community in 2014."@en ;
+    skos:notation "SDN:P01::RMBTHG14" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Topographic height range of seafloor relative to Mean Sea Level datum by derivation from GEBCO_14 30 arc-second global grid and computation over a 10 km radius"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/ULAA/>,
+        <http://vocab.nerc.ac.uk/collection/S05/current/S050303/>,
+        <http://vocab.nerc.ac.uk/collection/S07/current/S0700053/> .
+
 <http://vocab.nerc.ac.uk/collection/P01/current/RMICROC1/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::RMICROC1" ;
     dcterms:date "2023-12-12 13:46:09.0" ;
@@ -1051288,6 +1051358,29 @@
     skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UUKG/>,
         <http://vocab.nerc.ac.uk/collection/S02/current/S041/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S037/> .
+
+<http://vocab.nerc.ac.uk/collection/P01/current/TMPCLR14/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::TMPCLR14" ;
+    dcterms:date "2026-12-15 17:08:05.0" ;
+    dcterms:identifier "SDN:P01::TMPCLR14" ;
+    pav:authoredOn "2026-12-15 17:08:05.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/TMPCLR14/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "LongTermAvgTemp_10km" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/TEMP/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600082/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00640/> ;
+    skos:definition "The average temperature of the water body obtained from data extracted from a climatology (i.e. a data product compiled from historical data averaged over long-time periods) specified elsewhere in the metadata, and averaged over an area of 10km radius around the location of interest."@en ;
+    skos:notation "SDN:P01::TMPCLR14" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Temperature mean of the water body by derivation from a climatology and computation over a 10 km radius"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UPAA/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S032/>,
+        <http://vocab.nerc.ac.uk/collection/S05/current/S050304/>,
+        <http://vocab.nerc.ac.uk/collection/S07/current/S0700003/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/TMPRDCS1/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::TMPRDCS1" ;
