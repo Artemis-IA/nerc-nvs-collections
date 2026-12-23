@@ -14,7 +14,7 @@
     dcterms:conformsTo <https://w3id.org/env/puv>,
         <https://w3id.org/iadopt/ont> ;
     dcterms:creator "British Oceanographic Data Centre" ;
-    dcterms:date "2026-12-16 02:00:00.0" ;
+    dcterms:date "2026-12-23 02:00:00.0" ;
     dcterms:description "Terms built using the BODC parameter semantic model designed to describe individual measured phenomena. May be used to mark up sets of data such as a NetCDF array or spreadsheet column. Units must be specified when using a P01 code. The P06 unit that is linked to individual P01 in the NVS is the one used in BODC's systems but external users can use any appropriate units." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:publisher "Natural Environment Research Council" ;
@@ -23,7 +23,7 @@
     grg:RE_RegisterOwner "British Oceanographic Data Centre" ;
     rdfs:comment "Governance for vocabularies used within the data centre" ;
     rdfs:seeAlso <https://github.com/nvs-vocabs/P01> ;
-    owl:versionInfo "1398" ;
+    owl:versionInfo "1399" ;
     skos:altLabel "BODC PUV" ;
     skos:member <http://vocab.nerc.ac.uk/collection/P01/current/1IPSWF45/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/2IPSWF45/>,
@@ -11068,6 +11068,7 @@
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4CGCSD/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4CGCXX/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4CGMMX/>,
+        <http://vocab.nerc.ac.uk/collection/P01/current/CH4CISS1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4SGCX1/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4SGCX2/>,
         <http://vocab.nerc.ac.uk/collection/P01/current/CH4SGCXX/>,
@@ -317538,6 +317539,29 @@
         <http://vocab.nerc.ac.uk/collection/S02/current/S053/>,
         <http://vocab.nerc.ac.uk/collection/S04/current/S04189/> ;
     iop:hasMatrix <http://vocab.nerc.ac.uk/collection/S21/current/S21S023/> .
+
+<http://vocab.nerc.ac.uk/collection/P01/current/CH4CISS1/> rdf:type skos:Concept ;
+    dc:identifier "SDN:P01::CH4CISS1" ;
+    dcterms:date "2026-12-22 14:40:58.0" ;
+    dcterms:identifier "SDN:P01::CH4CISS1" ;
+    pav:authoredOn "2026-12-22 14:40:58.0" ;
+    pav:hasCurrentVersion <http://vocab.nerc.ac.uk/collection/P01/current/CH4CISS1/1/> ;
+    pav:version "1" ;
+    void:inDataset <http://vocab.nerc.ac.uk/.well-known/void> ;
+    owl:deprecated "false" ;
+    owl:versionInfo "1" ;
+    skos:altLabel "CH4_insitu" ;
+    skos:broader <http://vocab.nerc.ac.uk/collection/P02/current/DALK/>,
+        <http://vocab.nerc.ac.uk/collection/S06/current/S0600045/>,
+        <http://vocab.nerc.ac.uk/collection/S26/current/MAT00633/>,
+        <http://vocab.nerc.ac.uk/collection/S27/current/CS002920/> ;
+    skos:definition "Amount (quantity or mass) of the specified analyte in a unit volume of any body of fresh or salt water determined by in-situ measurements by an instrument."@en ;
+    skos:notation "SDN:P01::CH4CISS1" ;
+    skos:note "accepted"@en ;
+    skos:prefLabel "Concentration of methane {CH4 CAS 74-82-8} per unit volume of the water body [dissolved plus reactive particulate phase] by in-situ sensor"@en ;
+    skos:related <http://vocab.nerc.ac.uk/collection/P06/current/UPNM/>,
+        <http://vocab.nerc.ac.uk/collection/S02/current/S053/>,
+        <http://vocab.nerc.ac.uk/collection/S04/current/S04228/> .
 
 <http://vocab.nerc.ac.uk/collection/P01/current/CH4SGCX1/> rdf:type skos:Concept ;
     dc:identifier "SDN:P01::CH4SGCX1" ;
